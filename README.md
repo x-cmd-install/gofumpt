@@ -14,11 +14,11 @@ x install gofumpt
 
 ## Code insight
 
-Total: **7,277** lines of code across **33** files in the top 5 languages.
+Total: **7,332** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,277 | 2,354 | 911 | 29 |
+| Go | 7,332 | 2,375 | 911 | 29 |
 | Markdown | 0 | 613 | 294 | 3 |
 | Text | 0 | 1 | 0 | 1 |
 
@@ -41,7 +41,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.0` (2026-09-07)
-- **Last commit**: 2026-10-12
+- **Last commit**: 2026-12-05
 - **Assets in release**: 8
 
 ## Popularity
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 1 · **Closed issues**: 226 · **Open issues**: 13 · **Commits**: 427
+- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 1 · **Closed issues**: 226 · **Open issues**: 13 · **Commits**: 436
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 1 | 1 | 32 |
-| 90d | 2026-09-06 | 1 | 0 | 0 | 2 | 1 | 66 |
-| last180d | 2026-06-08 | 2 | 0 | 0 | 5 | 1 | 86 |
-| 360d | 2025-12-10 | 3 | 2 | 0 | 10 | 1 | 115 |
-| last720d | 2024-12-15 | 7 | 5 | 0 | 31 | 2 | 149 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 1 | 1 | 9 |
+| 90d | 2026-09-07 | 1 | 0 | 0 | 2 | 1 | 74 |
+| last180d | 2026-06-09 | 2 | 0 | 0 | 5 | 1 | 95 |
+| 360d | 2025-12-11 | 3 | 2 | 0 | 10 | 1 | 121 |
+| last720d | 2024-12-16 | 7 | 5 | 0 | 31 | 2 | 158 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:34:45Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:04Z._
