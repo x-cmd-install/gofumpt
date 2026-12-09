@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 17 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 1 | 1 | 26 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 2 | 1 | 91 |
-| last180d | 2026-06-11 | 2 | 0 | 0 | 5 | 1 | 112 |
-| 360d | 2025-12-13 | 3 | 2 | 0 | 10 | 1 | 138 |
-| last720d | 2024-12-18 | 7 | 5 | 0 | 31 | 2 | 175 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 1 | 17 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 1 | 1 | 26 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 2 | 1 | 91 |
+| last180d | 2026-06-12 | 2 | 0 | 0 | 5 | 1 | 112 |
+| 360d | 2025-12-14 | 3 | 2 | 0 | 10 | 1 | 138 |
+| last720d | 2024-12-19 | 7 | 5 | 0 | 31 | 2 | 175 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:07:57Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:11:06Z._
