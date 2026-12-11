@@ -1,36 +1,24 @@
 - repo: chimera
   subrepo: user
   srcname: gofumpt
-  binname: gofumpt-doc
-  visiblename: gofumpt-doc
+  binname: gofumpt
+  visiblename: gofumpt
   version: 0.9.2
   origversion: 0.9.2-r8
   status: outdated
-  summary: Stricter gofmt (documentation)
+  summary: Stricter gofmt
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_25_05
+- repo: nix_stable_24_05
   srcname: gofumpt
   visiblename: gofumpt
-  version: 0.8.0
+  version: 0.6.0
   origversion: null
   status: outdated
-  summary: Stricter gofmt
+  summary: A stricter gofmt
   maintainers:
     - rvolosatovs@riseup.net
-    - katexochen0@gmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_25_11
-  srcname: gofumpt
-  visiblename: gofumpt
-  version: 0.9.2
-  origversion: null
-  status: outdated
-  summary: Stricter gofmt
-  maintainers:
-    - rvolosatovs@riseup.net
-    - katexochen0@gmail.com
+    - katexochen@github
   licenses:
     - BSD-3-Clause
 - repo: arch
@@ -59,14 +47,76 @@
 - repo: chimera
   subrepo: user
   srcname: gofumpt
-  binname: gofumpt
-  visiblename: gofumpt
+  binname: gofumpt-doc
+  visiblename: gofumpt-doc
   version: 0.9.2
   origversion: 0.9.2-r8
   status: outdated
-  summary: Stricter gofmt
+  summary: Stricter gofmt (documentation)
   licenses:
     - BSD-3-Clause
+- repo: epel_9
+  srcname: gofumpt
+  binnames:
+    - gofumpt
+    - gofumpt-debuginfo
+    - gofumpt-debugsource
+  visiblename: gofumpt
+  version: 0.12.0
+  origversion: 0.12.0-2.el9
+  status: newest
+  summary: Stricter gofmt
+  licenses:
+    - BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: epel_10
+  srcname: gofumpt
+  binnames:
+    - gofumpt
+    - gofumpt-debuginfo
+    - gofumpt-debugsource
+  visiblename: gofumpt
+  version: 0.12.0
+  origversion: 0.12.0-2.el10_3
+  status: newest
+  summary: Stricter gofmt
+  licenses:
+    - BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: gofumpt
+  binnames:
+    - gofumpt
+    - gofumpt-debuginfo
+    - gofumpt-debugsource
+  visiblename: gofumpt
+  version: 0.12.0
+  origversion: 0.12.0-2.fc44
+  status: newest
+  summary: Stricter gofmt
+  licenses:
+    - BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: gofumpt
+  binnames:
+    - gofumpt
+    - gofumpt-debuginfo
+    - gofumpt-debugsource
+  visiblename: gofumpt
+  version: 0.12.0
+  origversion: 0.12.0-2.fc45
+  status: newest
+  summary: Stricter gofmt
+  licenses:
+    - BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: gofumpt
@@ -138,22 +188,34 @@
   summary: A strict formatter for Go language
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_24_05
-  srcname: gofumpt
-  visiblename: gofumpt
-  version: 0.6.0
-  origversion: null
-  status: outdated
-  summary: A stricter gofmt
-  maintainers:
-    - rvolosatovs@riseup.net
-    - katexochen@github
-  licenses:
-    - BSD-3-Clause
 - repo: nix_stable_24_11
   srcname: gofumpt
   visiblename: gofumpt
   version: 0.7.0
+  origversion: null
+  status: outdated
+  summary: Stricter gofmt
+  maintainers:
+    - rvolosatovs@riseup.net
+    - katexochen0@gmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_05
+  srcname: gofumpt
+  visiblename: gofumpt
+  version: 0.8.0
+  origversion: null
+  status: outdated
+  summary: Stricter gofmt
+  maintainers:
+    - rvolosatovs@riseup.net
+    - katexochen0@gmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_11
+  srcname: gofumpt
+  visiblename: gofumpt
+  version: 0.9.2
   origversion: null
   status: outdated
   summary: Stricter gofmt
@@ -174,7 +236,7 @@
     - katexochen0@gmail.com
   licenses:
     - BSD-3-Clause
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: gofumpt
   visiblename: gofumpt
   version: 0.12.0
@@ -186,15 +248,16 @@
     - katexochen0@gmail.com
   licenses:
     - BSD-3-Clause
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: gofumpt
-  binname: gofumpt
   visiblename: gofumpt
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: outdated
-  summary: A strict formatter for Go language
+  version: 0.12.0
+  origversion: null
+  status: newest
+  summary: Stricter gofmt
+  maintainers:
+    - rvolosatovs@riseup.net
+    - katexochen0@gmail.com
   licenses:
     - BSD-3-Clause
 - repo: termux
