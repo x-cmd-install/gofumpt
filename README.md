@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,119 · **Forks**: 138 · **Open issues**: 239 · **Contributors**: 42
+- **Stars**: 4,117 · **Forks**: 138 · **Open issues**: 239 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 17 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 1 | 17 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 1 | 1 | 58 |
-| last180d | 2026-06-24 | 2 | 0 | 0 | 3 | 1 | 108 |
-| 360d | 2025-12-26 | 3 | 0 | 0 | 10 | 1 | 137 |
-| last720d | 2024-12-31 | 7 | 5 | 0 | 31 | 2 | 174 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 17 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 1 | 17 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 1 | 1 | 58 |
+| last180d | 2026-06-25 | 2 | 0 | 0 | 3 | 1 | 108 |
+| 360d | 2025-12-27 | 3 | 0 | 0 | 10 | 1 | 137 |
+| last720d | 2025-01-01 | 7 | 5 | 0 | 31 | 2 | 174 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:41Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:39:47Z._
