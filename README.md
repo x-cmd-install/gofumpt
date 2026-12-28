@@ -14,12 +14,12 @@ x install gofumpt
 
 ## Code insight
 
-Total: **7,648** lines of code across **35** files in the top 5 languages.
+Total: **7,467** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,648 | 2,448 | 943 | 31 |
-| Markdown | 0 | 632 | 302 | 3 |
+| Go | 7,467 | 2,413 | 928 | 31 |
+| Markdown | 0 | 641 | 308 | 3 |
 | Text | 0 | 1 | 0 | 1 |
 
 ## OpenSSF Scorecard
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.0` (2026-09-07)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-27
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 4,121 · **Forks**: 138 · **Open issues**: 239 · **Contributors**: 42
+- **Stars**: 4,120 · **Forks**: 138 · **Open issues**: 239 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 229 · **Open issues**: 10 · **Commits**: 458
+- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 230 · **Open issues**: 9 · **Commits**: 487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 22 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 1 | 22 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 1 | 1 | 63 |
-| last180d | 2026-06-30 | 2 | 0 | 0 | 3 | 1 | 113 |
-| 360d | 2026-01-01 | 3 | 0 | 0 | 10 | 1 | 142 |
-| last720d | 2025-01-06 | 7 | 5 | 0 | 31 | 2 | 178 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 1 | 51 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 1 | 1 | 92 |
+| last180d | 2026-07-01 | 2 | 0 | 0 | 3 | 1 | 142 |
+| 360d | 2026-01-02 | 3 | 0 | 0 | 10 | 1 | 171 |
+| last720d | 2025-01-07 | 7 | 5 | 0 | 31 | 2 | 207 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:33:19Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:07:25Z._
