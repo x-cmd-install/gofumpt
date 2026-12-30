@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 51 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 51 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 1 | 1 | 92 |
-| last180d | 2026-07-02 | 2 | 0 | 0 | 3 | 1 | 142 |
-| 360d | 2026-01-03 | 3 | 0 | 0 | 10 | 1 | 171 |
-| last720d | 2025-01-08 | 7 | 5 | 0 | 31 | 2 | 207 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 51 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 1 | 1 | 92 |
+| last180d | 2026-07-03 | 2 | 0 | 0 | 3 | 1 | 142 |
+| 360d | 2026-01-04 | 3 | 0 | 0 | 10 | 1 | 171 |
+| last720d | 2025-01-09 | 7 | 5 | 0 | 31 | 2 | 207 |
 
 ## Release assets
 
@@ -76,18 +76,6 @@ Lowest-scoring checks:
 | [gofumpt_v0.12.0_windows_386.exe](https://github.com/mvdan/gofumpt/releases/download/v0.12.0/gofumpt_v0.12.0_windows_386.exe) | 3.0 MiB | `native/win/x64` |
 | [gofumpt_v0.12.0_windows_amd64.exe](https://github.com/mvdan/gofumpt/releases/download/v0.12.0/gofumpt_v0.12.0_windows_amd64.exe) | 3.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/gofumpt). **9** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.10.0` | ⚠️ outdated |
-| Homebrew | `0.12.0` | ✅ latest |
-| Fedora rawhide | `0.12.0` | ✅ latest |
-| Nix unstable | `0.12.0` | ✅ latest |
-| Void | `0.9.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gofumpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:42Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:06:04Z._
