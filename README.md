@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 1 · **Closed issues**: 230 · **Open issues**: 10 · **Commits**: 490
+- **Releases**: 17 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 230 · **Open issues**: 10 · **Commits**: 490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 1 | 54 |
-| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 2 | 54 |
-| 90d | 2026-10-03 | 0 | 0 | 1 | 1 | 2 | 95 |
-| last180d | 2026-07-05 | 2 | 0 | 1 | 3 | 2 | 145 |
-| 360d | 2026-01-06 | 3 | 0 | 1 | 10 | 2 | 174 |
-| last720d | 2025-01-11 | 7 | 5 | 1 | 31 | 3 | 210 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 1 | 54 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 2 | 54 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 1 | 2 | 95 |
+| last180d | 2026-07-06 | 2 | 0 | 0 | 3 | 2 | 145 |
+| 360d | 2026-01-07 | 3 | 0 | 0 | 10 | 2 | 174 |
+| last720d | 2025-01-12 | 7 | 5 | 0 | 31 | 3 | 210 |
 
 ## Release assets
 
@@ -76,18 +76,6 @@ Lowest-scoring checks:
 | [gofumpt_v0.12.0_windows_386.exe](https://github.com/mvdan/gofumpt/releases/download/v0.12.0/gofumpt_v0.12.0_windows_386.exe) | 3.0 MiB | `native/win/x64` |
 | [gofumpt_v0.12.0_windows_amd64.exe](https://github.com/mvdan/gofumpt/releases/download/v0.12.0/gofumpt_v0.12.0_windows_amd64.exe) | 3.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/gofumpt). **9** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.10.0` | ⚠️ outdated |
-| Homebrew | `0.12.0` | ✅ latest |
-| Fedora rawhide | `0.12.0` | ✅ latest |
-| Nix unstable | `0.12.0` | ✅ latest |
-| Void | `0.9.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gofumpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +85,4 @@ Install metadata for gofumpt lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:25Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:57:49Z._
